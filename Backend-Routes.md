@@ -21,6 +21,8 @@
   * Updates a user's styles on their profile
 * PUT api/users/{id}/location
   * Updates a user's location on their profile
+* PUT api/users/{id}/instruments
+  * Updates a user's instruments that they play on their profile
 * POST api/users/search
   * Returns a list of users based on the search criteria in the body of the request
 * GET api/users/instruments/{id}
