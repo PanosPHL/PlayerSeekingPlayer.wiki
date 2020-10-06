@@ -29,6 +29,8 @@
   * Returns a list of users who play a specific instrument
 * GET api/users/styles/{id}
   * Returns a list of users who play a specific style of music
+* GET api/users/{id}/bands
+  * Returns all of the (public) bands for a given user
 
 ## Bands
 
