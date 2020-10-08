@@ -13,16 +13,8 @@
   * Returns a user and their profile information based on their id
 * POST api/users
   * Signs up a new user
-* PUT api/users/{id}/bio
-  * Updates a user's biography
-* PUT api/users/{id}/recordings
-  * Updates a user's recordings on their profile
-* PUT api/users/{id}/styles
-  * Updates a user's styles on their profile
-* PUT api/users/{id}/location
-  * Updates a user's location on their profile
-* PUT api/users/{id}/instruments
-  * Updates a user's instruments that they play on their profile
+* PUT api/users/{id}/profile
+  * Updates a user's profile information
 * POST api/users/search
   * Returns a list of users based on the search criteria in the body of the request
 * GET api/users/instruments/{id}
