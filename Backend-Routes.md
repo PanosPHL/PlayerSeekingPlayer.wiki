@@ -28,6 +28,8 @@
 
 * GET api/bands/{id}
   * Returns information about a band based on their id
+* POST api/bands
+  * Creates instance of band
 * POST api/bands/{id}/users/{id}
   * Extends an invitation to a user for a band
 * PUT api/bands/{id}/users/{id}
