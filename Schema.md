@@ -1,1 +1,1 @@
-![](https://github.com/PanosPHL/PlayerSeekingPlayer/blob/master/wiki/player-seeking-player-schema.png)
+![](https://github.com/PanosPHL/PlayerSeekingPlayer/blob/master/wiki/player-seeking-player-shema.png)
